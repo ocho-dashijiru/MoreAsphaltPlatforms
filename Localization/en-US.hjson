@@ -1,0 +1,65 @@
+Mods: {
+	AsphaltPlatforms: {
+		AsphaltPlatformT1: Asphalt Platform T1
+		AsphaltPlatformT2: Asphalt Platform T2
+		AsphaltPlatformT3: Asphalt Platform T3
+		AsphaltPlatformT4: Asphalt Platform T4
+
+		Items: {
+			AsphaltPlatformT1: {
+				DisplayName: Asphalt Platform T1
+				Tooltip: ""
+			}
+
+			AsphaltPlatformT2: {
+				DisplayName: Asphalt Platform T2
+				Tooltip: ""
+			}
+
+			AsphaltPlatformT3: {
+				DisplayName: Asphalt Platform T3
+				Tooltip: ""
+			}
+
+			AsphaltPlatformT4: {
+				DisplayName: Asphalt Platform T4
+				Tooltip: ""
+			}
+		}
+	}
+
+	MoreAsphaltPlatforms: {
+		Items: {
+			AsphaltPlatformT1: {
+				DisplayName: Asphalt Platform T1
+				Tooltip: ""
+			}
+
+			AsphaltPlatformT2: {
+				DisplayName: Asphalt Platform T2
+				Tooltip: ""
+			}
+
+			AsphaltPlatformT3: {
+				DisplayName: Asphalt Platform T3
+				Tooltip: ""
+			}
+
+			AsphaltPlatformT4: {
+				DisplayName: Asphalt Platform T4
+				Tooltip: ""
+			}
+		}
+
+		Configs: {
+			AsphaltConfig: {
+				DisplayName: Asphalt Config
+
+				SpeedFactor: {
+					Label: Platform Speed Factor
+					Tooltip: ""
+				}
+			}
+		}
+	}
+}

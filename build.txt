@@ -1,0 +1,8 @@
+author = Ocho
+version = 1.0.0
+displayName = More Asphalt Platforms
+buildIgnore = .vs\*, Properties\*, *.csproj, *.user, obj\*, bin\*, *.config, .git\*, .github\*, LICENSE, README.md, .editorconfig, .gitignore, .gitattributes, Effects\Compiler\*
+hideCode = false
+hideResources = true
+includeSource = false
+includePDB = true
